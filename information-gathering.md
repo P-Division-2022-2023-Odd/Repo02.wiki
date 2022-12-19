@@ -1,21 +1,18 @@
-# Some examples of processing machines: 
-1. Food processing machine
-2. Data processing
-3. Agricultural processing machines
-4. industrial processing machines                                                 
-
-
-PROCESSING MACHINE
+# PROCESSING MACHINE
 
 What is processing machine? A device that contains set of instructions given by the user that converts the raw data into useful, Organized and according to the requirement of the user.
 
 Why do we need a processing machine? These machines divide the most complex tasks into smaller simpler tasks and gives the same and most accurate output at optimal amount of time.
 
-Examples of processing machines • Food processing machine • Data processing machine • Agricultural processing machine • Industrial processing machine
+Examples of processing machines 
+• Food processing machine 
+• Data processing machine 
+• Agricultural processing machine 
+• Industrial processing machine
 
 Food processing machines: These are the machines that are used to produce large number of similar kind of food products in both economical and efficient manner.
 
-Pineapple chopping machine:
+## Pineapple chopping machine:
 
 Principle: This machine inputs raw pineapple and gives chopped pineapple as a output.
 
@@ -32,8 +29,11 @@ Step 4: Then the pineapple is chopped into 8 even with the help of another hydra
 
 Parts required:
 
-• A large cylindrical container which has enough space to carry the four steps mentioned above. • Four sharp blades that can cut the pineapple easily • Two cylindrical shaped hydraulic powered containers that are equipped with sharp edges • A circular conveyor belt powered with motors and other electrical components.
-
+• A large cylindrical container which has enough space to carry the four steps mentioned above.
+• Four sharp blades that can cut the pineapple easily
+• Two cylindrical shaped hydraulic powered containers that are equipped with sharp edges
+• A circular conveyor belt powered with motors and other electrical components.
+SOURCES: https://youtube.com/shorts/CdfUeCUQ54w?feature=share
 
 
 ## GRAIN DRINKS PROCESSING MACHINE:
