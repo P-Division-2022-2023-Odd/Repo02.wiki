@@ -33,6 +33,7 @@ Parts required:
 • Four sharp blades that can cut the pineapple easily
 • Two cylindrical shaped hydraulic powered containers that are equipped with sharp edges
 • A circular conveyor belt powered with motors and other electrical components.
+
 SOURCES: https://youtube.com/shorts/CdfUeCUQ54w?feature=share
 
 
