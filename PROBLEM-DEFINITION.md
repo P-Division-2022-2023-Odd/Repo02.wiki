@@ -32,5 +32,22 @@ A Dough cutting and shaping is time consuming and need more laborers. Because of
 |3.|Materials to be used|Materials used to build,must be clean and fresh|
 |4.|No of dough pieces|The machine should prepare minimum of 10 dough balls per minute|
 |5.|No of operations|The machine should work fine for at least 6-8 attempts|
+
+## 1.4 Identify Constraints
+step 1: prepare a list of design constraints
+|sl no|Constraints|
+|-----|-----------|
+1.|Machine should be 2 cubic feet|
+2.|Machine should work continuisly for 4hrs|
+3.|Machine should be durable for 8-10 uses|
+4.|Cost of machine should be within 4000rs|
+5.|Diameter of each dough ball should be 5cm|
+6.|Power consumption of the machine should be 3000watts|
+7.|Machine should be less than 5kgs in weight|
+8.|Each dough ball should weight 10grams|
+7.|The container must store 1kg of dough|
+
+
+
  
 
