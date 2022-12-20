@@ -25,5 +25,12 @@ A Dough cutting and shaping is time consuming and need more laborers. Because of
 |19|Thrusting the dough|by pulley/manually|Function|
 
 ## **1.2** Basic Survey and requirements
-|
+|sl no|observation from surveys|Requirements|
+|-----|------------------------|------------|
+|1.|Weight of machine|It should be easy to carry and transportable|
+|2.|Cost|Machine should be built with minimum budget|
+|3.|Materials to be used|Materials used to build,must be clean and fresh|
+|4.|No of dough pieces|The machine should prepare minimum of 10 dough balls per minute|
+|5.|No of operations|The machine should work fine for at least 6-8 attempts|
+ 
 
