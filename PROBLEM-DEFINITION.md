@@ -33,6 +33,23 @@ A Dough cutting and shaping is time consuming and need more laborers. Because of
 |4.|No of dough pieces|The machine should prepare minimum of 10 dough balls per minute|
 |5.|No of operations|The machine should work fine for at least 6-8 attempts|
 
+
+
+
+## **1.3** Identifying Client's Objectives
+|Sl.No|    Objectives   |
+|-----|-----------------|
+|1|Machine should be Semi-automatic|
+|2|Machine should be protable|
+|3|Machine should be hygienic|
+|4|Machine should be User-friendly|
+
+
+Problem definition version 1.1:-
+Design a semi-automatic dough shaping and cutting machine,which is able to shape the dough in spherical shape and process it,it should be protable and user-friendly.
+
+
+
 ## 1.4 Identify Constraints
 
 |sl no|Constraints|
