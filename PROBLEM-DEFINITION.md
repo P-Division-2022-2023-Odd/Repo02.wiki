@@ -22,6 +22,7 @@ A Dough cutting and shaping is time consuming and need more laborers. Because of
 |16|Capacity for storing the dough|1 kg|Constraint|
 |17|Should the dough be kneeded|No|Function|
 |18|Should the dough be dispensed|Yes|Function|
+|19|Thrusting the dough|by pulley/manually|Function|
 
 ## **1.2** Basic Survey and requirements
 |
