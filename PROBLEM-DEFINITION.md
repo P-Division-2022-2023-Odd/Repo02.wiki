@@ -45,7 +45,7 @@ A Dough cutting and shaping is time consuming and need more laborers. Because of
 |4|Machine should be User-friendly|
 
 
-Problem definition version 1.1:-
+### Problem definition version 1.1:-
 Design a semi-automatic dough shaping and cutting machine,which is able to shape the dough in spherical shape and process it,it should be protable and user-friendly.
 
 
@@ -63,6 +63,7 @@ Design a semi-automatic dough shaping and cutting machine,which is able to shape
 7.|Machine should be less than 5kgs in weight|
 8.|Each dough ball should weight 10grams|
 7.|The container must store 1kg of dough|
+
 
 
 
