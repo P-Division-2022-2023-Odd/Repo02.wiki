@@ -34,7 +34,7 @@ A Dough cutting and shaping is time consuming and need more laborers. Because of
 |5.|No of operations|The machine should work fine for at least 6-8 attempts|
 
 ## 1.4 Identify Constraints
-step 1: prepare a list of design constraints
+
 |sl no|Constraints|
 |-----|-----------|
 1.|Machine should be 2 cubic feet|
