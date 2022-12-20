@@ -46,6 +46,7 @@ A Dough cutting and shaping is time consuming and need more laborers. Because of
 
 
 ### Problem definition version 1.1:-
+
 Design a semi-automatic dough shaping and cutting machine,which is able to shape the dough in spherical shape and process it,it should be protable and user-friendly.
 
 
@@ -64,22 +65,25 @@ Design a semi-automatic dough shaping and cutting machine,which is able to shape
 8.|Each dough ball should weight 10grams|
 7.|The container must store 1kg of dough|
 
-Problem 
+Problem  definition 1.2:-
+Design a semi-automatic dough shaping and cutting machine,which is able to shape the dough in spherical shape and process it,it should be protable and user-friendly,it should be 2 cubic feet in enitirity,and should work for at least 4hrs,and should be operational for 8-10 uses,the cost of the machine should not exceed 4000(rs) and diameter of each dough processed should be 5(cm) and each dough should weight 10(grams)and the power consumption of the machine should be 3000(watts),the weight of the machine should be less than 5(kgs) and it should store 1(kg) of dough. 
 
 
 
 ## **1.5**Establish Functions
+
 |SL.NO|      Functions     | 
 |-----|---------------------|
-|01| Dough shaping and cutting |
+|01| Cutting and shaping the dough |
 |02| Thrusting the dough|
 |03|Alarm after each dough is processed|
 |04| Storing the dough |
 |05| Sensing the dough when it reaches for processing|
 |06| Dispensing the dough after processing |
 
+Problem definition version 1.3:-
 
-
+Design a semi-automatic dough shaping and cutting machine,which is able to shape the dough in spherical shape and process it,it should be protable and user-friendly,it should be 2 cubic feet in enitirity,and should work for at least 4hrs,and should be operational for 8-10 uses,the cost of the machine should not exceed 4000(rs) and diameter of each dough processed should be 5(cm) and each dough should weight 10(grams)and the power consumption of the machine should be 3000(watts),the weight of the machine should be less than 5(kgs) and it should store 1(kg) of dough.Machine should sense the dough when it reaches for processing and should alert the user after every dough is processed and should dispense the dough after processing.
 
  
 
