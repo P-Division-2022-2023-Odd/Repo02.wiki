@@ -64,6 +64,20 @@ Design a semi-automatic dough shaping and cutting machine,which is able to shape
 8.|Each dough ball should weight 10grams|
 7.|The container must store 1kg of dough|
 
+Problem 
+
+
+
+## **1.5**Establish Functions
+|SL.NO|      Functions     | 
+|-----|---------------------|
+|01| Dough shaping and cutting |
+|02| Thrusting the dough|
+|03|Alarm after each dough is processed|
+|04| Storing the dough |
+|05| Sensing the dough when it reaches for processing|
+|06| Dispensing the dough after processing |
+
 
 
 
